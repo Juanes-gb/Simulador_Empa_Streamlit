@@ -23,7 +23,7 @@ with st.sidebar:
         dur = st.number_input('Duración simulada (min)', 1, 180, 60, 1)
         iniciar = st.form_submit_button('Iniciar / repetir', type='primary', use_container_width=True)
     st.caption('La ventilación se optimiza para el estado inicial y se mantiene fija tras el salto de carga.')
-    st.markdown('[Consultar notebook académico](https://colab.research.google.com/drive/1sPtKs1nycO1e_VcUVmzxb5m5MCSfxR0A?usp=sharing)')
+    st.markdown('[Consultar notebook académico](https://colab.research.google.com/drive/19Aes4S1HVe8lLYWWk9JDbhtxD78dXU17?usp=sharing)')
 
 if 'prueba' not in st.session_state:
     st.session_state.prueba = None
